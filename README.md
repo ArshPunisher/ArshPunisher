@@ -109,9 +109,6 @@ const arsh = {
 <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ArshPunisher&theme=github_dark" alt="stats" />
 <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ArshPunisher&theme=github_dark&utcOffset=5.5" alt="productive time" />
 
-<br/><br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ArshPunisher&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=1F6FEB&area=true&area_color=1F6FEB&hide_border=true&radius=12" alt="activity graph" />
 
 </div>
 
